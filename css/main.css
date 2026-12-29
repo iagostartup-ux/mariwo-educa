@@ -1,0 +1,10 @@
+/* Ponto de entrada: define a ordem das camadas e importa cada arquivo.
+   Em produção, pode ser concatenado/minificado sem mudar o resultado. */
+@layer reset, tokens, base, components, sections, utilities;
+
+@import url("reset.css") layer(reset);
+@import url("tokens.css") layer(tokens);
+@import url("base.css") layer(base);
+@import url("components.css") layer(components);
+@import url("sections.css") layer(sections);
+@import url("utilities.css") layer(utilities);

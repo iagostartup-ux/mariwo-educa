@@ -1,0 +1,28 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-block-start: var(--header-h);
+}
+
+body {
+  min-block-size: 100dvh;
+  overflow-x: clip;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--color-ink);
+  background: var(--color-bg-alt);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}

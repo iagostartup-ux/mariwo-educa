@@ -1,0 +1,54 @@
+/* Design tokens: paleta, tipografia, espaçamento e movimento. */
+:root {
+  color-scheme: light dark;
+
+  /* Paleta da marca */
+  --navy-700: #0a2060;
+  --navy-900: #0b1445;
+  --red-600: #e31b23;
+  --red-700: #c8161d;
+  --green-700: #0b7a5b;
+
+  /* Tokens semânticos: light-dark(claro, escuro) */
+  --color-ink: light-dark(#0a2060, #ffffff);
+  --color-soft: light-dark(#46527f, #b9c3e6);
+  --color-bg: light-dark(#f8f9fd, #0f1a5c);
+  --color-bg-alt: light-dark(#dfe6f5, #070d2e);
+  --color-card: light-dark(#ffffff, rgb(255 255 255 / 0.07));
+  --color-line: light-dark(rgb(10 32 96 / 0.16), rgb(255 255 255 / 0.18));
+  --color-glass: light-dark(rgb(255 255 255 / 0.58), rgb(20 34 96 / 0.55));
+  --color-glass-edge: light-dark(
+    rgb(255 255 255 / 0.9),
+    rgb(255 255 255 / 0.2)
+  );
+  --color-green: light-dark(#11926f, #33c79b);
+  --color-accent: var(--red-600);
+  --logo-filter: none;
+
+  /* Tipografia */
+  --font-display: Archivo, "Helvetica Neue", Arial, sans-serif;
+  --font-body: Jost, system-ui, sans-serif;
+
+  /* Espaçamento, forma e layout */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --container: 75rem;
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+  --section-pad: clamp(4rem, 10vw, 8rem);
+  --header-h: 4.5rem;
+
+  /* Camadas de empilhamento */
+  --z-scene: 5;
+  --z-header: 30;
+
+  /* Movimento */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --logo-filter: brightness(0) invert(1);
+  }
+}
