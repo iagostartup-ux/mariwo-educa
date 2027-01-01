@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Jost:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Jost:wght@400;500;600&display=swap"
     />
     <link rel="stylesheet" href="css/main.css" />
     <script type="module" src="js/main.js"></script>
@@ -214,27 +214,11 @@
       </section>
 
       <!-- Sobre -->
-      <section
-        id="sobre"
-        class="section section--white"
-        aria-labelledby="sobre-title"
-      >
-        <div class="container about">
-          <h2 id="sobre-title" class="section__title">
-            Um ecossistema de aprendizagem que une tecnologia, sustentabilidade
-            e ancestralidade.
-          </h2>
-          <div class="about__text">
-            <p class="lead lead--strong">
-              Formamos profissionais, empreendedores e organizações preparados
-              para os desafios do futuro.
-            </p>
-            <p class="lead">
-              Por meio de programas inovadores e soluções de inteligência
-              artificial, promovemos uma educação acessível, personalizada e
-              orientada à transformação social e ao desenvolvimento sustentável.
-            </p>
-          </div>
+      <section id="sobre" class="section manifesto" aria-labelledby="sobre-title">
+        <div class="container manifesto__inner">
+          <h2 id="sobre-title" class="manifesto__title">Um ecossistema de aprendizagem que une <strong>tecnologia</strong>, <strong>sustentabilidade</strong> e <strong>ancestralidade</strong>.</h2>
+          <p class="manifesto__lead">Formamos profissionais, empreendedores e organizações preparados para os desafios do futuro.</p>
+          <p>Por meio de programas inovadores e soluções de inteligência artificial, promovemos uma educação acessível, personalizada e orientada à transformação social e ao desenvolvimento sustentável.</p>
         </div>
       </section>
 
@@ -306,6 +290,7 @@
                     transformar ideias em realidade com impacto.”
                   </p>
                 </blockquote>
+                <a class="leader__in" href="https://www.linkedin.com/in/iagossantos/" target="_blank" rel="noopener" aria-label="LinkedIn de Iago Santos">LinkedIn ↗</a>
               </div>
             </article>
             <article class="leader leader--marina">
@@ -338,6 +323,7 @@
                     impacto.”
                   </p>
                 </blockquote>
+                <a class="leader__in" href="https://www.linkedin.com/in/marinameloni/" target="_blank" rel="noopener" aria-label="LinkedIn de Marina Meloni">LinkedIn ↗</a>
               </div>
             </article>
           </div>
@@ -345,283 +331,68 @@
       </section>
 
       <!-- Do palco à sala de aula -->
-      <section
-        id="palco"
-        class="section section--white"
-        aria-labelledby="palco-title"
-      >
-        <div class="container">
-          <h2 id="palco-title" class="section__title">
-            Do palco à sala de aula.
-          </h2>
-          <p class="section__lead">
-            Palestras, aulas, mentorias, consultorias, treinamentos,
-            educomunicação e marketing de conteúdo.
-          </p>
-          <p class="section__hint">
-            Arraste em qualquer direção e clique para ver inteiro.
-          </p>
-        </div>
-        <div class="container">
-          <div
-            class="field"
-            data-field
-            role="region"
-            aria-label="Galeria de fotos de eventos"
-          >
-            <ul class="field__source">
-              <li
-                data-title="TEDxSalvador"
-                data-text="Palestra no palco do TEDxSalvador."
-              >
-                <img
-                  src="assets/img/eventos/tedx-salvador.webp"
-                  alt="Palestra no palco do TEDxSalvador"
-                  loading="lazy"
-                />
+      <section id="palco" class="section hs" aria-labelledby="palco-title" data-hscroll>
+        <div class="hs__sticky">
+          <h2 id="palco-title" class="hs__title">Do palco à sala de aula.</h2>
+          <div class="hs__view">
+            <ul class="hs__track">
+              <li class="hs__panel">
+                <img src="assets/img/eventos/tedx-salvador.webp" alt="Palestra no palco do TEDxSalvador" loading="lazy" />
+                <h3>Palestras</h3>
               </li>
-              <li
-                data-title="Turma certificada"
-                data-text="Jovens com seus certificados."
-              >
-                <img
-                  src="assets/img/eventos/turma-certificada.webp"
-                  alt="Turma de jovens exibindo seus certificados"
-                  loading="lazy"
-                />
+              <li class="hs__panel">
+                <img src="assets/img/eventos/aula-em-sala.webp" alt="Aula com estudantes em sala" loading="lazy" />
+                <h3>Aulas</h3>
               </li>
-              <li data-title="MINA" data-text="Palestra no palco da MINA.">
-                <img
-                  src="assets/img/eventos/mina-palco.webp"
-                  alt="Palestrante no palco da MINA"
-                  loading="lazy"
-                />
+              <li class="hs__panel">
+                <img src="assets/img/eventos/roda-de-conversa.webp" alt="Roda de conversa em sala" loading="lazy" />
+                <h3>Mentorias</h3>
               </li>
-              <li
-                data-title="Aula em sala"
-                data-text="Formação com estudantes."
-              >
-                <img
-                  src="assets/img/eventos/aula-em-sala.webp"
-                  alt="Aula com estudantes em sala"
-                  loading="lazy"
-                />
+              <li class="hs__panel">
+                <img src="assets/img/eventos/mesa-de-dialogo.webp" alt="Mesa de diálogo com participantes" loading="lazy" />
+                <h3>Consultorias</h3>
               </li>
-              <li
-                data-title="Painel"
-                data-text="Painel com convidados no palco."
-              >
-                <img
-                  src="assets/img/eventos/painel.webp"
-                  alt="Painel com convidados no palco"
-                  loading="lazy"
-                />
+              <li class="hs__panel">
+                <img src="assets/img/eventos/turma-certificada.webp" alt="Turma de jovens com certificados" loading="lazy" />
+                <h3>Treinamentos</h3>
               </li>
-              <li
-                data-title="Roda de conversa"
-                data-text="Debate em círculo, de perto."
-              >
-                <img
-                  src="assets/img/eventos/roda-de-conversa.webp"
-                  alt="Roda de conversa em sala"
-                  loading="lazy"
-                />
+              <li class="hs__panel">
+                <img src="assets/img/eventos/debate-jovens.webp" alt="Debate com jovens em evento" loading="lazy" />
+                <h3>Educomunicação</h3>
               </li>
-              <li
-                data-title="Debate com jovens"
-                data-text="Conversa aberta com a juventude."
-              >
-                <img
-                  src="assets/img/eventos/debate-jovens.webp"
-                  alt="Debate com jovens em evento"
-                  loading="lazy"
-                />
-              </li>
-              <li data-title="Oficina" data-text="Aula em comunidade.">
-                <img
-                  src="assets/img/eventos/oficina-comunidade.webp"
-                  alt="Aula em comunidade"
-                  loading="lazy"
-                />
-              </li>
-              <li
-                data-title="Auditório"
-                data-text="Plateia em evento de formação."
-              >
-                <img
-                  src="assets/img/eventos/auditorio.webp"
-                  alt="Plateia em auditório"
-                  loading="lazy"
-                />
-              </li>
-              <li
-                data-title="Mesa de diálogo"
-                data-text="Encontro de trabalho."
-              >
-                <img
-                  src="assets/img/eventos/mesa-de-dialogo.webp"
-                  alt="Mesa de diálogo com participantes"
-                  loading="lazy"
-                />
-              </li>
-              <li
-                data-title="Rio Innovation Week"
-                data-text="Presença no Rio Innovation Week."
-              >
-                <img
-                  src="assets/img/eventos/rio-innovation-week.webp"
-                  alt="Palco do Rio Innovation Week"
-                  loading="lazy"
-                />
+              <li class="hs__panel">
+                <img src="assets/img/eventos/rio-innovation-week.webp" alt="Palco do Rio Innovation Week" loading="lazy" />
+                <h3>Marketing de conteúdo</h3>
               </li>
             </ul>
           </div>
+          <div class="hs__progress" aria-hidden="true"><div class="hs__bar"></div></div>
         </div>
       </section>
 
       <!-- Resultados -->
-      <section id="resultados" class="numbers" aria-labelledby="numbers-title">
+      <section id="resultados" class="numbers stats" aria-labelledby="numbers-title">
         <div class="container">
           <h2 id="numbers-title">Números e reconhecimento.</h2>
           <dl class="numbers__list">
-            <div><dt>empreendedores e jovens</dt><dd>+7.953</dd></div>
-            <div><dt>premiações</dt><dd>5</dd></div>
-            <div><dt>alunos premiados</dt><dd>+27</dd></div>
+            <div><dt>empreendedores e jovens</dt><dd data-countup>+7.953</dd></div>
+            <div><dt>premiações</dt><dd data-countup>5</dd></div>
+            <div><dt>alunos premiados</dt><dd data-countup>+27</dd></div>
           </dl>
-          <ul class="numbers__press" aria-label="Na mídia">
-            <li><a href="#midia">Exame</a></li><li><a href="#midia">Jornal Nacional</a></li><li><a href="#midia">TEDxSalvador</a></li><li><a href="#midia">Fiocruz InVivo</a></li>
-          </ul>
         </div>
       </section>
 
       <!-- Na mídia -->
-      <section
-        id="midia"
-        class="section section--white"
-        aria-labelledby="midia-title"
-      >
+      <section id="midia" class="section section--white" aria-labelledby="midia-title">
         <div class="container">
           <h2 id="midia-title" class="section__title">Na mídia.</h2>
-          <p class="section__hint">
-            Arraste para o lado e clique para ampliar.
-          </p>
-          <ul class="bento" data-bento>
-            <li class="bento__cell bento__cell--2x2">
-              <button
-                class="bento__item"
-                type="button"
-                data-title="As 50 startups que mudam o Brasil"
-                data-text="Exame"
-              >
-                <img
-                  src="assets/img/midia/exame.webp"
-                  data-thumb="assets/img/thumbs/exame.webp"
-                  alt="Reportagem da Exame: as 50 startups que mudam o Brasil"
-                  loading="lazy"
-                  draggable="false"
-                /><span class="bento__caption"
-                  ><strong>As 50 startups que mudam o Brasil</strong>Exame</span
-                >
-              </button>
-            </li>
-            <li class="bento__cell bento__cell--1x2">
-              <button
-                class="bento__item"
-                type="button"
-                data-title="Energia solar chega a comunidades do Rio"
-                data-text="Meio ambiente"
-              >
-                <img
-                  src="assets/img/midia/meio-ambiente.webp"
-                  data-thumb="assets/img/thumbs/meio-ambiente.webp"
-                  alt="Matéria: energia solar chega a comunidades do Rio"
-                  loading="lazy"
-                  draggable="false"
-                /><span class="bento__caption"
-                  ><strong>Energia solar chega a comunidades do Rio</strong>Meio
-                  ambiente</span
-                >
-              </button>
-            </li>
-            <li class="bento__cell bento__cell--2x1">
-              <button
-                class="bento__item"
-                type="button"
-                data-title="O criador do TrazFavela no JN"
-                data-text="Jornal Nacional"
-              >
-                <img
-                  src="assets/img/midia/jornal-nacional.webp"
-                  data-thumb="assets/img/thumbs/jornal-nacional.webp"
-                  alt="Criador do TrazFavela em reportagem do Jornal Nacional"
-                  loading="lazy"
-                  draggable="false"
-                /><span class="bento__caption"
-                  ><strong>O criador do TrazFavela no JN</strong>Jornal
-                  Nacional</span
-                >
-              </button>
-            </li>
-            <li class="bento__cell bento__cell--2x1">
-              <button
-                class="bento__item"
-                type="button"
-                data-title="TrazFavela, a startup que une a favela ao mundo"
-                data-text="TEDxSalvador"
-              >
-                <img
-                  src="assets/img/midia/tedx-trazfavela.webp"
-                  data-thumb="assets/img/thumbs/tedx-trazfavela.webp"
-                  alt="Palestra do TrazFavela no TEDxSalvador"
-                  loading="lazy"
-                  draggable="false"
-                /><span class="bento__caption"
-                  ><strong
-                    >TrazFavela, a startup que une a favela ao mundo</strong
-                  >TEDxSalvador</span
-                >
-              </button>
-            </li>
-            <li class="bento__cell bento__cell--2x1">
-              <button
-                class="bento__item"
-                type="button"
-                data-title="Energia solar: uma solução acessível para a falta de luz"
-                data-text="Fiocruz · InVivo"
-              >
-                <img
-                  src="assets/img/midia/fiocruz-invivo.webp"
-                  data-thumb="assets/img/thumbs/fiocruz-invivo.webp"
-                  alt="Matéria do portal InVivo, da Fiocruz, sobre energia solar"
-                  loading="lazy"
-                  draggable="false"
-                /><span class="bento__caption"
-                  ><strong
-                    >Energia solar: uma solução acessível para a falta de
-                    luz</strong
-                  >Fiocruz · InVivo</span
-                >
-              </button>
-            </li>
-            <li class="bento__cell bento__cell--1x2">
-              <button
-                class="bento__item"
-                type="button"
-                data-title="Osun e a subversão das lógicas de poder"
-                data-text="Podcast Vitoriosa"
-              >
-                <img
-                  src="assets/img/midia/podcast-vitoriosa.webp"
-                  data-thumb="assets/img/thumbs/podcast-vitoriosa.webp"
-                  alt="Podcast Vitoriosa com Marina Meloni"
-                  loading="lazy"
-                  draggable="false"
-                /><span class="bento__caption"
-                  ><strong>Osun e a subversão das lógicas de poder</strong
-                  >Podcast Vitoriosa</span
-                >
-              </button>
-            </li>
+          <ul class="blog">
+            <li><a class="post" href="https://exame.com/edicoes/1226/" target="_blank" rel="noopener"><img src="assets/img/midia/exame.webp" alt="" loading="lazy" /><span class="post__tag">Exame</span><h3>As 50 startups que mudam o Brasil</h3><span class="post__cta">Ver a edição ↗</span></a></li>
+            <li><a class="post" href="https://www.invivo.fiocruz.br/sustentabilidade/energia-solar/" target="_blank" rel="noopener"><img src="assets/img/midia/fiocruz-invivo.webp" alt="" loading="lazy" /><span class="post__tag">Fiocruz · InVivo</span><h3>Energia solar: uma solução acessível para a falta de luz</h3><span class="post__cta">Ler matéria ↗</span></a></li>
+            <li><a class="post" href="https://www.ted.com/tedx/events/50573" target="_blank" rel="noopener"><img src="assets/img/midia/tedx-trazfavela.webp" alt="" loading="lazy" /><span class="post__tag">TEDxSalvador</span><h3>TrazFavela, a startup que une a favela ao mundo</h3><span class="post__cta">Ver o evento ↗</span></a></li>
+            <li><div class="post"><img src="assets/img/midia/meio-ambiente.webp" alt="" loading="lazy" /><span class="post__tag">Meio ambiente</span><h3>Energia solar chega a comunidades do Rio</h3><span class="post__cta">Link em breve</span></div></li>
+            <li><div class="post"><img src="assets/img/midia/jornal-nacional.webp" alt="" loading="lazy" /><span class="post__tag">Jornal Nacional</span><h3>O criador do TrazFavela no JN</h3><span class="post__cta">Link em breve</span></div></li>
+            <li><div class="post"><img src="assets/img/midia/podcast-vitoriosa.webp" alt="" loading="lazy" /><span class="post__tag">Podcast Vitoriosa</span><h3>Osun e a subversão das lógicas de poder</h3><span class="post__cta">Link em breve</span></div></li>
           </ul>
         </div>
       </section>
@@ -637,33 +408,31 @@
             Clientes e parceiros.
           </h2>
         </div>
-        <div class="marquee" data-marquee>
-          <ul class="marquee__track">
-            <li><img src="assets/img/parceiros/01.webp" alt="SEBRAE" width="155" height="134" /></li>
-            <li><img src="assets/img/parceiros/02.webp" alt="World Creativity Day" width="177" height="132" /></li>
-            <li><img src="assets/img/parceiros/03.webp" alt="Inovativa Brasil" width="232" height="113" /></li>
-            <li><img src="assets/img/parceiros/04.webp" alt="Rede Afroambiental" width="363" height="115" /></li>
-            <li><img src="assets/img/parceiros/05.webp" alt="CAENA" width="164" height="164" /></li>
-            <li><img src="assets/img/parceiros/06.webp" alt="Rio Innovation Week" width="153" height="154" /></li>
-            <li><img src="assets/img/parceiros/07.webp" alt="Instituto JCPM" width="267" height="126" /></li>
-            <li><img src="assets/img/parceiros/08.webp" alt="Governo do Estado da Bahia, Secretaria da Educação" width="179" height="180" /></li>
-            <li><img src="assets/img/parceiros/09.webp" alt="Fábrica Cultural" width="247" height="158" /></li>
-            <li><img src="assets/img/parceiros/10.webp" alt="Wadhwani Foundation" width="240" height="143" /></li>
-            <li><img src="assets/img/parceiros/11.webp" alt="Clean Up the World" width="122" height="154" /></li>
-            <li><img src="assets/img/parceiros/12.webp" alt="Google for Startups" width="155" height="130" /></li>
-          </ul>
-          <ul class="marquee__track marquee__track--reverse">
-            <li><img src="assets/img/parceiros/13.webp" alt="UFRJ" width="149" height="205" /></li>
-            <li><img src="assets/img/parceiros/14.webp" alt="Instituto DuClima" width="155" height="163" /></li>
-            <li><img src="assets/img/parceiros/15.webp" alt="IPETEC" width="181" height="101" /></li>
-            <li><img src="assets/img/parceiros/16.webp" alt="GIZ" width="141" height="119" /></li>
-            <li><img src="assets/img/parceiros/17.webp" alt="Sesc" width="206" height="115" /></li>
-            <li><img src="assets/img/parceiros/18.webp" alt="Instituto Ọsẹ Dudu" width="153" height="128" /></li>
-            <li><img src="assets/img/parceiros/19.webp" alt="Amigança" width="246" height="135" /></li>
-            <li><img src="assets/img/parceiros/20.webp" alt="Fiocruz" width="155" height="183" /></li>
-            <li><img src="assets/img/parceiros/21.webp" alt="Energy Summit" width="142" height="142" /></li>
-            <li><img src="assets/img/parceiros/22.webp" alt="Darwin Startups" width="264" height="131" /></li>
-            <li><img src="assets/img/parceiros/23.webp" alt="Mastercard" width="216" height="120" /></li>
+        <div class="lsphere" data-logosphere>
+          <ul>
+            <li><img draggable="false" src="assets/img/parceiros/01.webp" alt="SEBRAE" width="155" height="134" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/02.webp" alt="World Creativity Day" width="177" height="132" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/03.webp" alt="Inovativa Brasil" width="232" height="113" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/04.webp" alt="Rede Afroambiental" width="363" height="115" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/05.webp" alt="CAENA" width="164" height="164" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/06.webp" alt="Rio Innovation Week" width="153" height="154" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/07.webp" alt="Instituto JCPM" width="267" height="126" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/08.webp" alt="Governo do Estado da Bahia, Secretaria da Educação" width="179" height="180" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/09.webp" alt="Fábrica Cultural" width="247" height="158" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/10.webp" alt="Wadhwani Foundation" width="240" height="143" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/11.webp" alt="Clean Up the World" width="122" height="154" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/12.webp" alt="Google for Startups" width="155" height="130" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/13.webp" alt="UFRJ" width="149" height="205" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/14.webp" alt="Instituto DuClima" width="155" height="163" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/15.webp" alt="IPETEC" width="181" height="101" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/16.webp" alt="GIZ" width="141" height="119" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/17.webp" alt="Sesc" width="206" height="115" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/18.webp" alt="Instituto Ọsẹ Dudu" width="153" height="128" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/19.webp" alt="Amigança" width="246" height="135" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/20.webp" alt="Fiocruz" width="155" height="183" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/21.webp" alt="Energy Summit" width="142" height="142" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/22.webp" alt="Darwin Startups" width="264" height="131" /></li>
+            <li><img draggable="false" src="assets/img/parceiros/23.webp" alt="Mastercard" width="216" height="120" /></li>
           </ul>
         </div>
       </section>
@@ -695,54 +464,37 @@
         </div>
       </section>
 
-      <section id="contato" class="cta" aria-labelledby="cta-title">
-        <div class="cta__stage" data-sphere>
-          <div class="sphere" aria-hidden="true"></div>
-          <div class="cta__content">
-            <p class="eyebrow">Quer saber mais?</p>
-            <h2 id="cta-title">
-              Conhecimento em oportunidades. Tecnologia em impacto.
-              Ancestralidade em caminhos possíveis.
-            </h2>
-            <a
+      <section id="contato" class="mhero" aria-labelledby="cta-title">
+        <div class="mhero__content">
+          <p class="mhero__tag">Quer saber mais?</p>
+          <h2 id="cta-title"><span style="--i:0">Conhecimento</span> <span style="--i:1">em</span> <span style="--i:2">oportunidades.</span> <span style="--i:3">Tecnologia</span> <span style="--i:4">em</span> <span style="--i:5">impacto.</span> <span style="--i:6">Ancestralidade</span> <span style="--i:7">em</span> <span style="--i:8">caminhos</span> <span style="--i:9">possíveis.</span></h2>
+          <a
               class="btn btn--primary btn--whatsapp"
               data-whatsapp
              
               href="https://wa.me/557197074231?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mariwo%20Educa%20e%20gostaria%20de%20agendar%20uma%20reuni%C3%A3o."
               ><span class="btn__text">Agende uma reunião</span></a
             >
-            <p class="cta__links">
-              <a href="mailto:mariwo.educa@gmail.com">mariwo.educa@gmail.com</a>
-              · www.mariwo.com.br
-            </p>
-          </div>
+          <p class="mhero__links"><a href="mailto:mariwo.educa@gmail.com">mariwo.educa@gmail.com</a> · www.mariwo.com.br</p>
         </div>
+        <div class="mhero__marquee" aria-hidden="true"><div class="mhero__track"><img src="assets/img/eventos/tedx-salvador.webp" alt="" loading="lazy" /><img src="assets/img/eventos/turma-certificada.webp" alt="" loading="lazy" /><img src="assets/img/eventos/aula-em-sala.webp" alt="" loading="lazy" /><img src="assets/img/eventos/mesa-de-dialogo.webp" alt="" loading="lazy" /><img src="assets/img/eventos/debate-jovens.webp" alt="" loading="lazy" /><img src="assets/img/eventos/roda-de-conversa.webp" alt="" loading="lazy" /><img src="assets/img/eventos/rio-innovation-week.webp" alt="" loading="lazy" /><img src="assets/img/eventos/tedx-salvador.webp" alt="" loading="lazy" /><img src="assets/img/eventos/turma-certificada.webp" alt="" loading="lazy" /><img src="assets/img/eventos/aula-em-sala.webp" alt="" loading="lazy" /><img src="assets/img/eventos/mesa-de-dialogo.webp" alt="" loading="lazy" /><img src="assets/img/eventos/debate-jovens.webp" alt="" loading="lazy" /><img src="assets/img/eventos/roda-de-conversa.webp" alt="" loading="lazy" /><img src="assets/img/eventos/rio-innovation-week.webp" alt="" loading="lazy" /></div></div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container site-footer__inner">
-        <a
-          class="brand"
-          href="#inicio"
-          aria-label="Mariwo Educa, voltar ao início"
-        >
-          <img
-            class="brand__mark"
-            src="assets/img/marca/folha.webp"
-            alt=""
-            width="217"
-            height="200"
-          />
-          <img
-            class="brand__word"
-            src="assets/img/marca/mariwo.webp"
-            alt="Mariwo"
-            width="559"
-            height="80"
-          />
-        </a>
-        <p>mariwo.educa@gmail.com · © 2026 Mariwo Educa</p>
+    <footer class="site-footer foot">
+      <a class="foot__brand" href="#inicio" aria-label="Mariwo Educa, voltar ao início">
+        <img src="assets/img/marca/folha.webp" alt="" width="217" height="200" />
+        <img src="assets/img/marca/mariwo.webp" alt="Mariwo" width="559" height="80" />
+      </a>
+      <div class="foot__grid">
+        <p><b>Idioma</b>Português (Brasil)</p>
+        <nav aria-label="Rodapé"><b>Informações</b><a href="#sobre">Sobre</a><a href="#palco">Programas</a><a href="#perguntas">Perguntas frequentes</a><a href="#parceiros">Parceiros</a></nav>
+        <p><b>Contato</b><a href="https://wa.me/557197074231?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mariwo%20Educa%20e%20gostaria%20de%20agendar%20uma%20reuni%C3%A3o.">WhatsApp</a><a href="mailto:mariwo.educa@gmail.com">mariwo.educa@gmail.com</a></p>
+        <form class="foot__news" onsubmit="location.href='mailto:mariwo.educa@gmail.com?subject=Quero%20receber%20novidades&amp;body='+encodeURIComponent('Meu e-mail: '+this.email.value);return false">
+          <label for="news">Fique por dentro</label>
+          <div><input id="news" name="email" type="email" placeholder="Seu e-mail" required /><button type="submit">Enviar</button></div>
+        </form>
+        <p class="foot__copy">© 2026 Mariwo Educa</p>
       </div>
     </footer>
 
